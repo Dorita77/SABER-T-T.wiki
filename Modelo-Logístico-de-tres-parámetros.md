@@ -1,3 +1,3 @@
 # Modelo logístico de tres parámetros
 
-$$ \alpha $$
+$$ f'  underbrace{ab}  ab  overrightarrow{ab} $$
